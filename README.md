@@ -1,16 +1,84 @@
-# React + Vite
+# Crochet Noni 🧶
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Handmade with Love.**
 
-Currently, two official plugins are available:
+Crochet Noni is a modern, responsive website for showcasing handmade crochet products. It features a warm, welcoming design that helps visitors explore product categories and featured crochet items.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Live Website:** [https://crochet-noni.vercel.app](https://crochet-noni.vercel.app)  
+📦 **GitHub Repository:** [Crochet-Noni_react](https://github.com/diaamohamed26/Crochet-Noni_react)
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Modern design inspired by handmade crochet craftsmanship.
+- Responsive layout for desktop, tablet, and mobile.
+- Homepage with a welcoming hero section.
+- Product categories and featured products.
+- Reusable product cards and React components.
+- Client-side navigation.
+- Icons powered by Lucide React.
 
-## Expanding the Oxlint configuration
+## 🛠️ Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- **React 19**
+- **Vite**
+- **Tailwind CSS 4**
+- **React Router**
+- **Axios**
+- **Lucide React**
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/diaamohamed26/Crochet-Noni_react.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Crochet-Noni_react
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## 📦 Production Build
+
+```bash
+npm run build
+npm run preview
+```
+
+## 🌍 Live Deployment
+
+Deployed on Vercel:
+
+[https://crochet-noni.vercel.app](https://crochet-noni.vercel.app)
+
+## 👨‍💻 Developer
+
+**Diaa Mohamed Abdelazize**
+
+- GitHub: [@diaamohamed26](https://github.com/diaamohamed26)
+- LinkedIn: [Diaa Mohamed](https://linkedin.com/in/diaa-mohamed-a50460125)
+
+---
+
+Made with ❤️ and creativity.
